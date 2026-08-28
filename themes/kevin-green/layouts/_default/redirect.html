@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting...</title>
+    <!-- Meta Refresh Redirect -->
+    <meta http-equiv="refresh" content="0; url={{ .Params.redirect }}" />
+    <link rel="stylesheet" href="{{ "css/styles.css" | relURL }}">
+  </head>
+  <body>
+    {{ partial "header.html" . }}
+    <main>
+      <section class="blog section" id="blog">
+        <article style="min-height: 75vh">
+          <h2 class="blog__blog__title">{{ .Title }}</h2>
+          <hr class="blog__hr__line" />
+          <div class="blog__text">
+            <p>
+              If you are not redirected automatically,
+              <a href="{{ .Params.redirect }}"><b>click here.</b></a>
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+    {{ partial "footer.html" . }} {{ partial "analytics.html" . }}
+  </body>
+</html>

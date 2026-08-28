@@ -1,0 +1,18 @@
+# Hugo build output and caches
+public/
+-p/
+.hugo_build.lock
+resources/_gen/
+assets/jsconfig.json
+hugo_stats.json
+
+# Syncthing metadata
+.stfolder/
+
+# OS/IDE metadata
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+public/
+resources/_gen/

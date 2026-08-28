@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ .Title }} | {{ .Date.Format "2006-01-02" }}</title>
+    <link rel="stylesheet" href="{{ "css/styles.css" | relURL }}">
+    {{ partial "metadata.html" . }}
+  </head>
+  <body>
+    {{ partial "header.html" . }}
+    <!--==================== BLOG ====================-->
+    <section class="blog section" id="blog">
+      <article style="min-height: 75vh">
+        <h2 class="blog__blog__title">{{ .Title }}</h2>
+        <h2 class="blog__info">
+          Published on
+          <span id="blog-date">{{ .Date.Format "2006-01-02" }}</span> by
+          <a class="nav__link blog__text__link" href="{{ "/" | relURL }}#about">
+            Kevin Zarate
+          </a>          
+        </h2>
+        <hr class="blog__hr__line" />
+        <div class="blog__text">{{ .Content }}</div>
+      </article>
+    </section>
+    {{ partial "analytics.html" . }}
+    {{ partial "related-posts.html" . }}
+    <div class="pagination">
+      {{ if .Page.Prev }}
+        <a id="prevButton" class="pagination__button" href="{{ .Page.Prev.Permalink }}">← Previous</a>
+      {{ end }}
+      {{ if .Page.Next }}
+        <a id="nextButton" class="pagination__button" href="{{ .Page.Next.Permalink }}">Next →</a>
+      {{ end }}
+    </div>
+       
+    {{ partial "comentario.html" . }}
+    {{ partial "footer.html" . }}
+  </body>
+</html>

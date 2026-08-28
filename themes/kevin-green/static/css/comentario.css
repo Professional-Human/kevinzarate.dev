@@ -1,0 +1,164 @@
+/* Comentario stuff that I'm not touching again (I hate the names) */
+.comentario-root {
+  position: relative;
+  padding: 0;
+  width: 100%;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #343a40;
+  max-width: 70vw;
+  margin: auto auto;
+}
+
+.comentario-profile-bar{
+  margin-top: 12px;
+}
+
+.button.comentario-button.comentario-fw-bold {
+  border: var(--first-color);
+  color: var(--white-color);
+}
+textarea.comentario-touched{
+  background-color: var(--container-color);
+}
+.comentario-comment-editor {
+  background-color: var(--container-color);
+}
+.comentario-card-body p{
+  color: var(--text-color);
+}
+.comentario-touched {
+  height: 130px;
+  background-color: lightblue;
+}
+
+.comentario-root textarea.comentario-touched:invalid {
+  border: 1px solid var(--container-color) !important;
+}
+
+.comentario-touched {
+  background-color: var(--text-color-light) !important;
+}
+
+.comentario-root a{
+  color: var(--text-color) !important;
+}
+.comentario-icon{
+  color: var(--text-color) !important;
+}
+.comentario-btn-tool{
+ margin-left: 4px !important;
+ margin-right: 4px !important;
+}
+.comentario-root {
+  position: relative;
+  padding: 0;
+  width: 100%;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #343a40;
+  max-width: 70vw;
+  margin: auto auto;
+}
+
+.button.comentario-button.comentario-fw-bold {
+  border: var(--first-color);
+  color: var(--white-color);
+}
+textarea.comentario-touched{
+  background-color: var(--container-color);
+}
+.comentario-comment-editor {
+  background-color: var(--container-color);
+}
+.comentario-card-body p{
+  color: var(--text-color);
+}
+.comentario-touched {
+  height: 130px;
+  background-color: lightblue;
+}
+
+.comentario-root textarea.comentario-touched:invalid {
+  border: 1px solid var(--container-color) !important;
+}
+
+.comentario-touched {
+  background-color: var(--text-color-light) !important;
+}
+
+/* Comentario stuff end "Powered by Comentario" link */
+.comentario-root a{
+  position: relative !important;
+  color: var(--text-color-light) !important;
+  font-size: var(--smaller-font-size) !important;
+  font-weight: var(--font-semi-bold) !important;
+  transition: color 0.3s !important;
+}
+
+
+.comentario-root a::after {
+  content: "" !important;
+  width: 0 !important;
+  height: 2px !important;
+  background-color: var(--white-color) !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: -0.1rem !important;
+  transition: width 0.3s !important;
+}
+
+.comentario-root a:hover {
+  color: var(--white-color) !important;
+}
+
+.comentario-root a:hover::after {
+  width: 25% !important;
+}
+
+.comentario-icon{
+  color: var(--text-color) !important;
+}
+.comentario-btn-tool{
+ margin-left: 4px !important;
+ margin-right: 4px !important;
+}
+.comentario-btn:not(.comentario-btn-tool) {
+ background-color: var(--black-color) !important;
+ padding: 1.1rem 1.5rem !important;
+ color: var(--white-color) !important;
+ font-weight: var(--font-medium) !important;
+ transition: background-color 0.4s !important;
+ fill: aqua !important;
+}
+
+.comentario-btn:hover {
+  color: var(--white-color) !important;
+  background-color: var(--first-color) !important;
+}
+
+.comentario-btn, .comentario-btn-tool{
+  color: var(--white-color) !important;
+}
+.comentario-fw-bold {
+  font-weight: bold !important; /* Make the text bold */
+}
+
+.comentario-btn-tool .comentario-icon path {
+ fill: red; /* Change to your desired color */
+}
+
+/* login prompt */
+.comentario-dialog-header{
+  background-color: var(--black-color) !important;
+}
+.comentario-dialog-body{
+  background-color: var(--container-color) !important;
+}
+.comentario-dialog-header {
+  color: var(--text-color-light) !important; /* Change 'red' to the color you want */
+}
+
+/* Comentario stuff end/

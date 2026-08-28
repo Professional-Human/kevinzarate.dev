@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+{{ partial "header.html" . }}
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+        <!--==================== BLOG ====================-->
+        <section class="blog section" id="blog">
+          <article style="min-height: 75vh">
+            <h2 class="blog__blog__title"><span>404 Page Not Found</span></h2>
+            <h2 class="blog__info">
+              Yeah... I have no idea what you're looking for, but here are some suggestions
+            </h2>
+            <hr class="blog__hr__line" />
+            <p class="blog__text">
+              <ul class="footer__links blog__text">
+                  <li><a href="../index.html#home" class=" blog__link">Home</a></li>
+                  <li><a href="../blog.html" class="questions__title blog__link">Blog</a></li>
+                  <li><a href="steam://run/236850" class="questions__title blog__link">Europa Universalis IV</a></li>
+              </ul>                  
+            </p>
+          </article>
+        </section>
+      </main>
+      {{ partial "analytics.html" . }}
+{{ partial "footer.html" . }}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Posts</title>
+    <link rel="stylesheet" href="{{ "css/styles.css" | relURL }}">
+  </head>
+  <body>
+    {{ partial "header.html" . }}
+
+    <main>
+      <section class="blog section" id="posts" style="min-height: 75vh">
+        <article style="min-height: 75vh">
+          <h2 class="section__title-1">
+            <span>All Posts</span>
+          </h2>
+          <div class="blog__container container grid">
+            {{ range where .Site.RegularPages "Params.excludeFromPosts" "!="
+            true }}
+            <article class="blog__card">
+              <div class="blog__image">
+                <img
+                  src="{{ .Params.thumbnail | relURL }}"
+                  alt="Post thumbnail"
+                  class="blog__img"
+                />
+                <a
+                  href="{{ .RelPermalink }}"
+                  class="blog__button button"
+                  target="_blank"
+                >
+                  <i class="ri-arrow-right-up-line"></i>
+                </a>
+              </div>
+              <div class="blog__content">
+                <h3 class="blog__subtitle">
+                  Date Published: {{ .Date.Format "January 2, 2006" }}
+                </h3>
+                {{ with .Params.tags }}
+                <h3 class="blog__subtitle">Topic: {{ delimit . ", " }}</h3>
+                {{ end }}
+                <h2 class="blog__title">
+                  <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                </h2>
+                <p class="blog__description">{{ .Params.description }}</p>
+              </div>
+              <div class="blog__buttons">
+                <a
+                  href="{{ .RelPermalink }}"
+                  target="_blank"
+                  class="blog__link"
+                >
+                  <i class="ri-news-line"></i> Read More
+                </a>
+              </div>
+            </article>
+            {{ end }}
+          </div>
+        </article>
+      </section>
+    </main>
+
+    {{ partial "footer.html" . }} {{ partial "analytics.html" . }}
+  </body>
+</html>
